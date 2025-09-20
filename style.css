@@ -1,0 +1,504 @@
+/* ------------------------------ */
+/* Reset default body/html styling */
+/* ------------------------------ */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+}
+
+/* ------------------------------ */
+/* Sidebar Styling */
+/* ------------------------------ */
+.sidebar {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    background: linear-gradient(to bottom, #1a1a2e, #162447, #1f4068, #e43f5a);
+    overflow-x: hidden;
+    transition: width 0.5s ease; /* smooth open/close */
+    padding-top: 60px;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 15px 30px;
+    font-size: 1.2em;
+    color: #f0f0f0;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.sidebar a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    transform: scale(1.05);
+}
+
+.sidebar .closebtn {
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    font-size: 2em;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* ------------------------------ */
+/* Menu Button Styling */
+/* ------------------------------ */
+.menu-btn {
+    font-size: 2em;
+    cursor: pointer;
+    position: fixed;
+    top: 15px;
+    left: 20px;
+    z-index: 1000;
+    color: #fff;
+    background-color: rgba(255,255,255,0); /* transparent */
+    border: 2px solid #fff;
+    border-radius: 12px;
+    padding: 12px 18px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.menu-btn:hover {
+    transform: scale(1.15);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* ------------------------------ */
+/* Main Content Styling - Homepage */
+/* ------------------------------ */
+.main-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;  /* vertical center */
+    align-items: center;      /* horizontal center */
+    text-align: center;
+    color: white;
+    padding: 100px 20px;
+    min-height: 100vh;        /* full viewport height */
+    width: 100%;              /* full width */
+    
+    /* Background image */
+    background-image: url('https://static.vecteezy.com/system/resources/thumbnails/043/217/691/small/old-holy-bible-with-golden-cross-on-old-rustic-vintage-wooden-table-and-black-wall-church-faith-christian-background-banner-panorama-photo.jpg');
+    background-size: cover;     /* fill container */
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    /* animation for content appearance */
+    animation: fadeInContent 1.5s ease forwards;
+}
+
+/* Darken content when sidebar is open */
+.sidebar-open .main-content {
+    filter: brightness(0.7);
+}
+
+/* ------------------------------ */
+/* Keyframe Animations */
+/* ------------------------------ */
+@keyframes fadeInContent {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ------------------------------ */
+/* Responsive Adjustments */
+/* ------------------------------ */
+@media (max-width: 600px) {
+    .sidebar a {
+        font-size: 1em;
+        padding: 12px 20px;
+    }
+
+    .menu-btn {
+        font-size: 1.5em;
+        padding: 10px 14px;
+    }
+}
+
+
+/* Import Google Font at the very top */
+@import url('https://fonts.googleapis.com/css2?family=Merriweather&display=swap');
+
+/* About Page Styling */
+.about-section {
+    /* Background: image with overlay */
+    background-image: url('https://png.pngtree.com/thumb_back/fw800/background/20240822/pngtree-close-up-of-a-crowd-raising-their-hands-in-prayer-to-image_16171631.jpg'); /* replace with your image URL */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: rgba(0, 0, 0, 0.3); /* dark overlay for readability */
+    background-blend-mode: overlay;
+
+    /* Text and layout */
+    color: white; /* text color over overlay */
+    padding: 100px 60px;
+    max-width: 1000px;
+    margin: 40px auto;
+    text-align: left;
+    line-height: 1.8;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border-radius: 15px;
+    font-family: 'Merriweather', serif;
+
+    /* Animation */
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Headings */
+.about-section h2 {
+    font-size: 3em;
+    text-align: center;
+    color: #ffd700; /* golden heading */
+    margin-bottom: 40px;
+}
+
+.about-section h3 {
+    font-size: 2em;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    color: #fff;
+    font-weight: 600;
+}
+
+/* Paragraphs and Lists */
+.about-section p, .about-section ul li {
+    font-size: 1.15em;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.about-section ul {
+    list-style-type: disc;
+    padding-left: 50px;
+    margin-bottom: 25px;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .about-section {
+        padding: 80px 40px;
+    }
+
+    .about-section h2 {
+        font-size: 2.5em;
+    }
+
+    .about-section h3 {
+        font-size: 1.7em;
+    }
+
+    .about-section p, .about-section ul li {
+        font-size: 1em;
+    }
+}
+
+@media (max-width: 600px) {
+    .about-section {
+        padding: 60px 20px;
+        margin: 20px auto;
+    }
+
+    .about-section h2 {
+        font-size: 2em;
+    }
+
+    .about-section h3 {
+        font-size: 1.4em;
+    }
+
+    .about-section p, .about-section ul li {
+        font-size: 0.95em;
+    }  }
+/* Sermons Page */
+.sermons-page {
+    background-image: url('https://images.unsplash.com/photo-1605567371057-8e9d2c403d35?auto=format&fit=crop&w=1470&q=80');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh; 
+    width: 100%; 
+    padding: 40px 15px;
+    color: white;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+/* Grid Layout */
+.sermons-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columns */
+    gap: 10px; /* tighter spacing */
+    margin-top: 15px;
+    width: 100%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Sermon Card */
+.sermon-video {
+    background-color: rgba(0,0,0,0.3);
+    padding: 4px;
+    border-radius: 6px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.sermon-video:hover {
+    transform: scale(1.02);
+    box-shadow: 0 3px 8px rgba(0,0,0,0.25);
+}
+
+.sermon-video h2 {
+    margin-bottom: 4px;
+    font-size: 14px;
+    color: #ffd700;
+}
+
+/* Smaller video size */
+.sermon-video iframe {
+    width: 100%;
+    height: 160px; /* smaller so all fit */
+    border: none;
+    border-radius: 5px;
+}
+
+/* Responsive: stack on small screens */
+@media (max-width: 900px) {
+    .sermons-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .sermons-grid {
+        grid-template-columns: 1fr;
+    }
+    .sermon-video iframe {
+        height: 200px; /* taller for phones */
+    }
+}
+
+
+
+    
+/* Sidebar Styling */
+.sidebar {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    background: linear-gradient(to bottom, #1a1a2e, #162447, #1f4068, #e43f5a);
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 60px;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 15px 30px;
+    font-size: 1.2em;
+    color: #f0f0f0;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+}
+
+.sidebar .closebtn {
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    font-size: 2em;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* Menu Button */
+.menu-btn {
+    font-size: 2em;
+    cursor: pointer;
+    position: fixed;
+    top: 15px;
+    left: 20px;
+    z-index: 1000;
+    color: #fff;
+    background-color: rgba(255,255,255,0); /* transparent background */
+    border: 2px solid #fff;
+    border-radius: 12px;
+    padding: 12px 18px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.menu-btn:hover {
+    transform: scale(1.15);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Main Content */
+.main-content {
+    text-align: center;
+    color: white;
+    padding: 100px 20px;
+    font-family: Arial, sans-serif;
+    background-image: url('https://static.vecteezy.com/system/resources/thumbnails/043/217/691/small/old-holy-bible-with-golden-cross-on-old-rustic-vintage-wooden-table-and-black-wall-church-faith-christian-background-banner-panorama-photo.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    transition: filter 0.3s ease;
+}
+
+/* Darken content when sidebar is open */
+.sidebar-open .main-content {
+    filter: brightness(0.7);
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .sidebar a {
+        font-size: 1em;
+        padding: 12px 20px;
+    }
+
+    .menu-btn {
+        font-size: 1.5em;
+        padding: 10px 14px;
+    }
+}
+/* Social Media Section */
+.social-media {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: rgba(0, 0, 0, 0.4); /* Semi-transparent background */
+    border-radius: 15px;
+    text-align: center;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.social-media h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #ffd700; /* gold heading */
+}
+
+.social-media a {
+    display: inline-block;
+    margin: 10px 0;
+    font-size: 1.2em;
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.social-media a i {
+    margin-right: 10px;
+    color: #00acee; /* default icon color (change per platform if needed) */
+}
+
+.social-media a:hover {
+    color: #ffeb3b;
+}
+
+/* Option to change page background easily */
+.main-content {
+    text-align: center;
+    color: white;
+    padding: 100px 20px;
+    font-family: Arial, sans-serif;
+    background-image: url('https://tse4.mm.bing.net/th/id/OIP.vawTOp7kg4SY2HqoUM7bFQHaE7?w=626&h=417&rs=1&pid=ImgDetMain&o=7&rm=3');
+    background-size: cover;
+    background-position: center;
+    height: 100%;
+    transition: filter 0.3s ease;
+}
+/* Reset default margins and paddings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Make html and body take full viewport height */
+html, body {
+    height: 100%;
+    width: 100%;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+/* Full-screen iframe map */
+iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+
+/* Optional: Add a floating header on top of the map */
+.header {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 12px 24px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    font-size: 20px;
+    font-weight: bold;
+    z-index: 10;
+}
+
+/* Optional: floating back button */
+.back-button {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: #3498db;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    box-s

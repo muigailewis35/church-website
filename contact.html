@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - First Baptist Church of Kenya Matathia</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for social icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Sidebar Menu -->
+    <div id="sidebar" class="sidebar">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeSidebar()">&times;</a>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="sermons.html">Sermons</a>
+        <a href="contact.html">Contact</a>
+        <a href="maps.html">Maps</a>
+    </div>
+
+    <!-- Menu Button -->
+    <span class="menu-btn" onclick="openSidebar()"><i class="fa fa-bars"></i></span>
+
+    <!-- Main Content -->
+    <div class="main-content contact-page">
+        <h1>Contact Us</h1>
+
+        <div class="contact-details">
+            <p><strong>Bishop Francis Muigai</strong> - Church Pastor: 0721556664</p>
+            <p><strong>Chairman</strong>: 0725667735</p>
+        </div>
+
+        <div class="social-media">
+            <h2>Follow Us</h2>
+            <a href="https://www.facebook.com/FirstBaptistJoylandMatathia" target="_blank">
+                <i class="fab fa-facebook-f"></i> First Baptist Joyland Matathia
+            </a><br>
+            <a href="https://www.tiktok.com/@firstbaptistjoyland" target="_blank">
+                <i class="fab fa-tiktok"></i> @firstbaptistjoyland
+            </a>
+        </div>
+    </div>
+
+    <!-- Sidebar Script -->
+    <script>
+        function openSidebar() {
+            document.getElementById("sidebar").style.width = "250px";
+            document.body.classList.add("sidebar-open");
+        }
+
+        function closeSidebar() {
+            document.getElementById("sidebar").style.width = "0";
+            document.body.classList.remove("sidebar-open");
+        }
+    </script>
+
+</body>
+</html>

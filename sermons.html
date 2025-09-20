@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sermons - First Baptist Church of Kenya Matathia</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome for menu icon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url("background.jpg") no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    .sermons-page {
+      text-align: center;
+      padding: 20px;
+    }
+
+    .sermons-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-gap: 15px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .sermon-video {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 5px;
+      border-radius: 8px;
+    }
+
+    .sermon-video h2 {
+      font-size: 14px;
+      margin: 5px 0;
+      color: #fff;
+    }
+
+    .sermon-video video {
+      width: 100%;
+      max-width: 280px;
+      height: 160px;
+      border-radius: 6px;
+      display: block;
+      margin: 0 auto;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sidebar Menu -->
+  <div id="sidebar" class="sidebar">
+    <a href="javascript:void(0)" class="closebtn" onclick="closeSidebar()">&times;</a>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="sermons.html">Sermons</a>
+    <a href="contact.html">Contact</a>
+    <a href="maps.html">Maps</a>
+  </div>
+
+  <!-- Menu Button -->
+  <span class="menu-btn" onclick="openSidebar()"><i class="fa fa-bars"></i></span>
+
+  <!-- Main Content -->
+  <div class="main-content sermons-page">
+    <h1 style="color:white;">Sermons</h1>
+    <p style="color:white;">Watch our latest sermons below</p>
+
+    <!-- Sermons Grid -->
+    <div class="sermons-grid">
+      <div class="sermon-video">
+        <h2>Sermon Title 1</h2>
+        <video controls preload="metadata">
+          <source src="videos/sermon1.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <div class="sermon-video">
+        <h2>Sermon Title 2</h2>
+        <video controls preload="metadata">
+          <source src="videos/sermon2.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <div class="sermon-video">
+        <h2>Sermon Title 3</h2>
+        <video controls preload="metadata">
+          <source src="videos/sermon3.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <div class="sermon-video">
+        <h2>Sermon Title 4</h2>
+        <video controls preload="metadata">
+          <source src="videos/sermon4.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <div class="sermon-video">
+        <h2>Sermon Title 5</h2>
+        <video controls preload="metadata">
+          <source src="videos/sermon5.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <div class="sermon-video">
+        <h2>Sermon Title 6</h2>
+        <video controls preload="metadata">
+          <source src="videos/sermon6.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sidebar Script -->
+  <script>
+    function openSidebar() {
+      document.getElementById("sidebar").style.width = "250px";
+      document.body.classList.add("sidebar-open");
+    }
+
+    function closeSidebar() {
+      document.getElementById("sidebar").style.width = "0";
+      document.body.classList.remove("sidebar-open");
+    }
+  </script>
+
+</body>
+</html>
